@@ -1,0 +1,9 @@
+name: perceptron
+version: 0.1.0
+
+authors:
+  - unullable <brosk1@atomicmail.io>
+
+crystal: '>= 1.22.3'
+
+license: MIT
